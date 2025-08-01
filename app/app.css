@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+body {
+  @apply bg-gradient-to-br from-indigo-500 to-purple-600 min-h-screen flex items-center justify-center font-sans;
+}
+
+/* カスタムアニメーション */
+@keyframes flip {
+  0% { transform: rotateY(0deg); }
+  50% { transform: rotateY(90deg); }
+  100% { transform: rotateY(0deg); }
+}
+
+.disc-flip {
+  animation: flip 0.6s ease-in-out;
+}
